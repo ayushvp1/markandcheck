@@ -22,28 +22,6 @@ export const servicesData = [
     ]
   },
   {
-    id: 'corporate-advisory',
-    title: "Corporate Advisory",
-    shortDescription: "Corporate secretarial and advisory support to keep your company compliant, well‑structured and investor‑ready.",
-    fullDescription: "We provide end‑to‑end corporate secretarial and advisory services covering company law, SEBI and labour law compliances. From day‑to‑day board support to complex transactions such as fund raising, capital structuring and related party dealings, we help you stay compliant while enabling growth.",
-    image: "/img/services/corporateadvisoru.jpg",
-    features: [
-      "Corporate Secretarial Services",
-      "Due Diligence Services",
-      "Advisory Services on: Corporate laws | SEBI | Labour laws and Other allied laws",
-      "Fund Raising Options",
-      "Capital Structuring FEMA – FCGPR, FCTRS, FLA return filing",
-      "Investment planning",
-      "Private Placement, Buyback, Employee Stock Option (ESOP), Issue of Sweat Equity & Other Securities",
-      "Related Party Transaction"
-    ],
-    benefits: [
-      "Informed decision making",
-      "Optimized corporate structure",
-      "Enhanced business value"
-    ]
-  },
-  {
     id: 'compliance-regulatory',
     title: "Compliance & Regulatory",
     shortDescription: "Comprehensive compliance and regulatory services to keep your business on track.",
@@ -57,7 +35,9 @@ export const servicesData = [
       "Updating clients with regulatory framework",
       "Procedural compliance required towards merger, demerger, acquisition, amalgamation, takeover, slump sale, etc.",
       "Procedure for compromise & arrangements",
-      "Company closure compliances – winding-up, strike off, etc."
+      "Company closure compliances – winding-up, strike off, etc.",
+      "Corporate Secretarial Services",
+      "Due Diligence Services"
     ],
     benefits: [
       "Reduced legal risks",
@@ -69,27 +49,13 @@ export const servicesData = [
     id: 'audit-assurance',
     title: "Audit & Assurance",
     shortDescription: "Independent audit and assurance services to enhance trust and transparency.",
-    fullDescription: "We provide comprehensive auditing and assurance services that strengthen stakeholder confidence, ensure regulatory compliance, and give you a clear view of your financial position.",
+    fullDescription: "We provide comprehensive auditing and assurance services that strengthen stakeholder confidence, ensure regulatory compliance, and give you a clear view of your financial position. We also provide practical, up‑to‑date tax advisory and compliance support so you can focus on running your business. From planning and structuring to filing and representation, our team helps you manage both direct and indirect tax obligations smoothly.",
     image: "/img/services/audit and assurance.jpg",
     features: [
       "Secretarial Audit",
       "Compliance Audit",
       "Process Audit",
-      "System Audit"
-    ],
-    benefits: [
-      "Enhanced financial credibility",
-      "Improved internal controls",
-      "Better compliance and governance"
-    ]
-  },
-  {
-    id: 'taxation',
-    title: "Taxation",
-    shortDescription: "End‑to‑end direct and indirect tax support to keep your business compliant and tax‑efficient.",
-    fullDescription: "We provide practical, up‑to‑date tax advisory and compliance support so you can focus on running your business. From planning and structuring to filing and representation, our team helps you manage both direct and indirect tax obligations smoothly.",
-    image: "/img/services/taxation.jpg",
-    features: [
+      "System Audit",
       "Tax planning & management",
       "Corporate & business taxation",
       "International taxation",
@@ -98,6 +64,9 @@ export const servicesData = [
       "Tax return filing"
     ],
     benefits: [
+      "Enhanced financial credibility",
+      "Improved internal controls",
+      "Better compliance and governance",
       "Reduced risk of tax disputes",
       "Better visibility over tax outflows",
       "Optimized tax structure"
@@ -141,25 +110,6 @@ export const servicesData = [
       "Lower risk of disputes",
       "Clarity for all parties",
       "Stronger legal posture"
-    ]
-  },
-  {
-    id: 'startup-msme',
-    title: "Startup & MSME",
-    shortDescription: "Specialised support for startups and MSMEs across registration, compliance and growth phases.",
-    fullDescription: "We work closely with founders and MSME owners to set up the right structure, access registrations and benefits, and stay compliant as the business grows.",
-    image: "/img/services/msme.jpg",
-    features: [
-      "Business idea formation & mentoring",
-      "SME listing & Compliance services",
-      "MSME Registration & compliance",
-      "Startup registration",
-      "Business modelling & forecasting"
-    ],
-    benefits: [
-      "Access to MSME benefits",
-      "Lower compliance friction",
-      "Better investor readiness"
     ]
   }
 ];

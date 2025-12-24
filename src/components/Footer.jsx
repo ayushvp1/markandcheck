@@ -5,13 +5,10 @@ export default function Footer() {
 
   const services = [
     { name: 'Registration', href: '/services/registration' },
-    { name: 'Corporate Advisory', href: '/services/corporate-advisory' },
     { name: 'Compliance & Regulatory', href: '/services/compliance-regulatory' },
     { name: 'Audit & Assurance', href: '/services/audit-assurance' },
-    { name: 'Taxation', href: '/services/taxation' },
     { name: 'Intellectual Property Rights', href: '/services/intellectual-property-rights' },
-    { name: 'Drafting & Documentation', href: '/services/drafting-documentation' },
-    { name: 'Startup & MSME', href: '/services/startup-msme' }
+    { name: 'Drafting & Documentation', href: '/services/drafting-documentation' }
   ];
 
   const quickLinks = [

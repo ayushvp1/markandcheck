@@ -97,8 +97,7 @@ export default function Header() {
 
                 {/* Line 3: Mark Your Dreams (tagline) */}
                 <p
-                  className="inline-block text-3xl md:text-4xl lg:text-5xl font-semibold mb-6 tracking-[0.25em] text-white"
-                  style={{ fontFamily: 'MrsSaintDelafield, system-ui, sans-serif' }}
+                  className="inline-block text-3xl md:text-4xl lg:text-5xl font-semibold mb-6 tracking-[0.25em] text-white font-serif italic"
                 >
                   Mark Your Dreams
                 </p>
@@ -151,8 +150,8 @@ export default function Header() {
             key={index}
             onClick={() => setCurrentSlide(index)}
             className={`w-3 h-3 rounded-full transition-all duration-300 ${index === currentSlide
-                ? 'bg-white shadow-lg scale-110'
-                : 'bg-white/50 hover:bg-white/75'
+              ? 'bg-white shadow-lg scale-110'
+              : 'bg-white/50 hover:bg-white/75'
               }`}
           />
         ))}

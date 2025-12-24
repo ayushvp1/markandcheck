@@ -18,7 +18,16 @@ export default function Navbar() {
     <nav className="shadow-lg fixed top-0 left-0 right-0 z-50 bg-[#F5F1E8]">
       <div className="max-w-6xl mx-auto px-4 sm:px-8 flex items-center justify-between h-20">
 
-        {/* Desktop Menu */}
+
+        {/* Logo */}
+        <Link href="/" className="flex-shrink-0">
+          <img 
+            src="/img/Mark_N_Check_Logo.png" 
+            alt="Mark & Check" 
+            className="h-10 md:h-12 w-auto" 
+          />
+        </Link>
+
         <ul className="hidden lg:flex items-center space-x-8">
           <li>
             <Link href="/" className="nav-link font-semibold transition-colors hover:text-[#8B7355]">
