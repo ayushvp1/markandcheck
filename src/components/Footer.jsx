@@ -1,15 +1,13 @@
 import Link from 'next/link';
+import { getAllServices } from '../data/services';
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
 
-  const services = [
-    { name: 'Registration', href: '/services/registration' },
-    { name: 'Compliance & Regulatory', href: '/services/compliance-regulatory' },
-    { name: 'Audit & Assurance', href: '/services/audit-assurance' },
-    { name: 'Intellectual Property Rights', href: '/services/intellectual-property-rights' },
-    { name: 'Drafting & Documentation', href: '/services/drafting-documentation' }
-  ];
+  const services = getAllServices().map(service => ({
+    name: service.title,
+    href: `/services/${service.id}`
+  }));
 
   const quickLinks = [
     { name: 'Home', href: '/' },

@@ -87,7 +87,7 @@ export default function Industries() {
               key={index}
               className="flex items-center p-3 sm:p-4 rounded-lg transition-colors duration-200 group cursor-pointer bg-[#C4B5A0]/60 hover:bg-[#5C4A3A]"
             >
-              <div className="flex-shrink-0 w-8 h-8 sm:w-10 sm:h-10 rounded-lg flex items-center justify-center mr-3 sm:mr-4 bg-white group-hover:bg-[#E8DCC8] transition-colors text-[#8B7355] group-hover:text-[#5C4A3A]">
+              <div className="flex-shrink-0 w-8 h-8 sm:w-10 sm:h-10 rounded-lg flex items-center justify-center mr-3 sm:mr-4 bg-white group-hover:bg-[#F5F1ED] transition-colors text-[#8B7355] group-hover:text-[#5C4A3A]">
                 {industry.icon}
               </div>
 

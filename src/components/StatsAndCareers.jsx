@@ -64,7 +64,7 @@ export default function StatsAndCareers() {
   };
 
   return (
-    <section ref={sectionRef} className="relative py-20 bg-[#F5F1E8] text-gray-900 overflow-hidden">
+    <section ref={sectionRef} className="relative py-20 bg-[#F5F1ED] text-gray-900 overflow-hidden">
       {/* Background Pattern */}
       <div className="absolute inset-0 opacity-20">
         <div className="absolute top-10 left-10 w-2 h-2 bg-[#8B7355] rounded-full"></div>
@@ -85,7 +85,7 @@ export default function StatsAndCareers() {
               Mark & Check <span className="text-[#8B7355]">Careers</span>
             </h2>
             <p className="text-lg text-gray-700 leading-relaxed">
-              We are a value driven organisation aspiring to meet the highest 
+              We are a value driven organisation aspiring to meet the highest
               professional, legal and ethical standards.
             </p>
           </div>
@@ -103,7 +103,7 @@ export default function StatsAndCareers() {
       </div>
 
       {/* Decorative Elements */}
-      <div className="absolute bottom-0 left-0 w-full h-32 bg-gradient-to-t from-[#E8DCC8]/30 to-transparent"></div>
+      <div className="absolute bottom-0 left-0 w-full h-32 bg-gradient-to-t from-[#F5F1ED]/30 to-transparent"></div>
     </section>
   );
 }

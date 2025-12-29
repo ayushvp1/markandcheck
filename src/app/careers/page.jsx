@@ -2,7 +2,7 @@ export default function CareersPage() {
   return (
     <div className="min-h-screen bg-white pt-20">
       {/* Header */}
-      <div className="bg-[#F5F1E8] py-16">
+      <div className="bg-[#F5F1ED] py-16">
         <div className="max-w-6xl mx-auto px-8 text-center">
           <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
             Join Our <span className="text-[#8B7355]">Team</span>
@@ -17,7 +17,7 @@ export default function CareersPage() {
       <div className="max-w-6xl mx-auto px-8 py-16">
         <div className="bg-white rounded-xl shadow-lg p-8 md:p-10 border border-gray-200">
           <h2 className="text-3xl font-bold mb-8 text-gray-900">Career Opportunities</h2>
-          
+
           {/* Two Column Layout */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
             {/* Requirements Section */}
