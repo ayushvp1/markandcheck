@@ -4,22 +4,22 @@ import { useRef, useEffect, useState } from 'react';
 
 export default function Clients() {
   const clients = [
-    { name: "Client 1", image: "/img/newedit/1.jpg" },
-    { name: "Client 2", image: "/img/newedit/2.jpg" },
-    { name: "Client 3", image: "/img/newedit/3.jpg" },
-    { name: "Client 4", image: "/img/newedit/4.jpg" },
-    { name: "Client 5", image: "/img/newedit/5.jpg" },
-    { name: "Client 6", image: "/img/newedit/6.jpg" },
-    { name: "Client 7", image: "/img/newedit/7.jpg" },
-    { name: "Client 8", image: "/img/newedit/8.jpg" },
-    { name: "Client 9", image: "/img/newedit/9.jpg" },
-    { name: "Client 10", image: "/img/newedit/10.jpg" },
-    { name: "Client 11", image: "/img/newedit/11.jpg" },
-    { name: "Client 12", image: "/img/newedit/12.jpg" },
-    { name: "Client 14", image: "/img/newedit/14.jpg" },
-    { name: "Client 15", image: "/img/newedit/15.jpg" },
-    { name: "Client 16", image: "/img/newedit/16.jpg" },
-    { name: "Client 17", image: "/img/newedit/17.jpg" }
+    { name: "Hilite", image: "/img/newedit/17.jpg" },
+    { name: "Boche chemmanur", image: "/img/newedit/5.jpg" },
+    { name: "Markaz", image: "/img/newedit/6.jpg" },
+    { name: "Talenmark", image: "/img/newedit/14.jpg" },
+    { name: "Imtibish", image: "/img/newedit/7.jpg" },
+    { name: "Careland", image: "/img/newedit/2.jpg" },
+    { name: "Fezzin", image: "/img/newedit/8.jpg" },
+    { name: "Fezco Freezia", image: "/img/newedit/9.jpg" },
+    { name: "Fezco Fiora", image: "/img/newedit/12.jpg" },
+    { name: "Woolen Park", image: "/img/newedit/16.jpg" },
+    { name: "Tourde Stories", image: "/img/newedit/15.jpg" },
+    { name: "Hillsinai", image: "/img/newedit/3.jpg" },
+    { name: "Face Leadership School", image: "/img/newedit/4.jpg" },
+    { name: "Life Infusion", image: "/img/newedit/1.jpg" },
+    { name: "Risala Update", image: "/img/newedit/11.jpg" },
+    { name: "Bake Yummy Fried chicken", image: "/img/newedit/10.jpg" }
   ];
 
   const scrollRef = useRef(null);
