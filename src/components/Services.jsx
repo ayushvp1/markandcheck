@@ -72,7 +72,7 @@ export default function Services() {
   };
 
   return (
-    <section id="services" className="py-16 bg-white">
+    <section id="services" className="py-16 bg-white scroll-mt-20">
       <div className="max-w-6xl mx-auto px-8">
         <div className="text-center mb-16">
           <h2
@@ -94,7 +94,7 @@ export default function Services() {
               <div className="mb-6">
                 {getServiceIcon(service.id)}
               </div>
-              
+
               <div className="flex-1">
                 <div className="flex items-start justify-between mb-3">
                   <h3 className="text-2xl font-semibold flex-1">

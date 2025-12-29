@@ -7,7 +7,7 @@ export default function ServicesPage() {
     const services = getAllServices();
 
     return (
-        <div className="min-h-screen bg-white">
+        <div className="min-h-screen bg-white pt-20">
             {/* Header */}
             <div className="gradient-green-light text-black py-16">
                 <div className="max-w-6xl mx-auto px-8 text-center">
@@ -94,7 +94,7 @@ export default function ServicesPage() {
                                 <div className="mb-6">
                                     {getServiceIcon(service.id)}
                                 </div>
-                                
+
                                 <div className="flex-1">
                                     <div className="flex items-start justify-between mb-3">
                                         <h3 className="text-xl font-semibold flex-1">

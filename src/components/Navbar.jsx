@@ -1,12 +1,27 @@
 "use client";
 import Image from "next/image";
 import Link from "next/link";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { usePathname } from "next/navigation";
 
 export default function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [isScrolled, setIsScrolled] = useState(false);
   const pathname = usePathname();
+
+  useEffect(() => {
+    const handleScroll = () => {
+      // Show navbar after scrolling 100px
+      if (window.scrollY > 100) {
+        setIsScrolled(true);
+      } else {
+        setIsScrolled(false);
+      }
+    };
+
+    window.addEventListener("scroll", handleScroll);
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
 
   const toggleMenu = () => {
     setIsMenuOpen(!isMenuOpen);
@@ -14,17 +29,25 @@ export default function Navbar() {
 
   const isHomePage = pathname === '/';
 
+  // Logic to determine if navbar should be visible
+  // On home page: only show if scrolled
+  // On other pages: always show
+  const shouldShowNavbar = !isHomePage || isScrolled;
+
   return (
-    <nav className="shadow-lg fixed top-0 left-0 right-0 z-50 bg-[#F5F1E8]">
+    <nav
+      className={`fixed top-0 left-0 right-0 z-[100] bg-[#F5F1ED]/95 backdrop-blur-md transition-all duration-300 ${shouldShowNavbar ? 'translate-y-0 opacity-100' : '-translate-y-full opacity-0 pointer-events-none'
+        }`}
+    >
       <div className="max-w-6xl mx-auto px-4 sm:px-8 flex items-center justify-between h-20">
 
 
         {/* Logo */}
         <Link href="/" className="flex-shrink-0">
-          <img 
-            src="/img/Mark_N_Check_Logo.png" 
-            alt="Mark & Check" 
-            className="h-10 md:h-12 w-auto" 
+          <img
+            src="/img/Mark_N_Check_Logo.png"
+            alt="Mark & Check"
+            className="h-10 md:h-12 w-auto"
           />
         </Link>
 
@@ -34,7 +57,7 @@ export default function Navbar() {
               Home
             </Link>
           </li>
-          <li>
+          {/* <li>
             {isHomePage ? (
               <a href="#about" className="nav-link font-semibold transition-colors hover:text-[#8B7355]">
                 About
@@ -44,7 +67,7 @@ export default function Navbar() {
                 About
               </Link>
             )}
-          </li>
+          </li> */}
           <li>
             <Link href="/services" className="nav-link font-semibold transition-colors hover:text-[#8B7355]">
               Services
@@ -95,7 +118,7 @@ export default function Navbar() {
       </div>
 
       {/* Mobile Menu */}
-      <div className={`lg:hidden border-t shadow-lg transition-all duration-300 bg-[#F5F1E8] ${isMenuOpen ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0 overflow-hidden'}`}>
+      <div className={`lg:hidden border-t shadow-lg transition-all duration-300 bg-[#F5F1ED] ${isMenuOpen ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0 overflow-hidden'}`}>
 
         <ul className="px-4 py-4 space-y-4">
           <li>

@@ -49,7 +49,7 @@ export default function OurStory() {
   };
 
   return (
-    <section ref={sectionRef} className="py-16 bg-white" id="our-story">
+    <section ref={sectionRef} className="py-16 bg-white scroll-mt-20" id="our-story">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <div className="inline-flex flex-col items-center mb-6">
           <h2 className="text-4xl font-bold text-gray-900">Our Story</h2>

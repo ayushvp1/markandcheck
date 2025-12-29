@@ -62,7 +62,7 @@ export default function Header() {
       </div>
 
       {/* Logo */}
-      <div className="absolute top-6 left-8 z-20">
+      <div className="absolute top-6 left-12 md:left-16 z-20">
 
         <a
           href="/"

@@ -6,7 +6,7 @@ export default function Contact() {
   const contact = getContactInfo();
 
   return (
-    <section id="contact" className="py-16 bg-white">
+    <section id="contact" className="py-16 bg-white scroll-mt-20">
       <div className="max-w-6xl mx-auto px-8">
         <div className="text-center mb-16">
           <h2
@@ -33,7 +33,7 @@ export default function Contact() {
               >
                 Contact Information
               </h3>
-              
+
               <div className="space-y-6">
                 {/* Phone */}
                 <div className="flex items-start space-x-4">
@@ -46,7 +46,7 @@ export default function Contact() {
                     <h4 className="font-medium text-lg mb-1" style={{ color: 'var(--black)' }}>
                       Phone
                     </h4>
-                    <a 
+                    <a
                       href={`tel:${contact.phone}`}
                       className="text-primary-brown hover:text-dark-brown transition-colors"
                     >
@@ -66,7 +66,7 @@ export default function Contact() {
                     <h4 className="font-medium text-lg mb-1" style={{ color: 'var(--black)' }}>
                       Email
                     </h4>
-                    <a 
+                    <a
                       href={`mailto:${contact.email}`}
                       className="text-primary-brown hover:text-dark-brown transition-colors"
                     >

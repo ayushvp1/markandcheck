@@ -10,12 +10,9 @@ import Clients from './Clients';
 import Contact from './Contact';
 import LatestUpdatesPreview from './LatestUpdatesPreview';
 
-import StickyLogo from './StickyLogo';
-
 export default function Home() {
   return (
     <div className="home-page">
-      <StickyLogo />
       <Header />
       <OurStory />
       <Services />

@@ -5,13 +5,13 @@ export default function About() {
   return (
     <section
       id="about"
-      className="py-20 relative overflow-hidden"
+      className="py-20 relative overflow-hidden scroll-mt-20"
       style={{
         background: 'linear-gradient(to right, var(--off-white), #ffffff)',
       }}
     >
       <div className="max-w-6xl mx-auto px-8">
-        
+
         {/* ===== OLD STYLE HEADING (restored) ===== */}
         <div className="text-center mb-12">
           <h2
