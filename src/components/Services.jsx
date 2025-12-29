@@ -4,76 +4,50 @@ import { getAllServices } from '../data/services';
 export default function Services() {
   const allServices = getAllServices();
 
-  // Only show first 4 services on home page
-  const services = allServices.slice(0, 4);
+  // Show all services
+  const services = allServices;
 
   // Icon mapping for each service
   const getServiceIcon = (id) => {
     const icons = {
-      'registration': (
+      'corporate-legal': (
         <svg className="w-12 h-12" viewBox="0 0 64 64" fill="none" stroke="currentColor" strokeWidth="2">
-          <rect x="12" y="8" width="32" height="44" rx="2" />
-          <path d="M20 16h16M20 24h16M20 32h10" strokeLinecap="round" />
-          <path d="M44 40l4 4 8-8" strokeLinecap="round" strokeLinejoin="round" />
-        </svg>
-      ),
-      'corporate-advisory': (
-        <svg className="w-12 h-12" viewBox="0 0 64 64" fill="none" stroke="currentColor" strokeWidth="2">
-          <rect x="16" y="32" width="32" height="20" rx="2" />
-          <path d="M24 32V24a8 8 0 0116 0v8" />
-          <circle cx="32" cy="42" r="2" fill="currentColor" />
-          <path d="M32 44v4" strokeLinecap="round" />
-        </svg>
-      ),
-      'compliance-regulatory': (
-        <svg className="w-12 h-12" viewBox="0 0 64 64" fill="none" stroke="currentColor" strokeWidth="2">
-          <path d="M32 8l20 8v16c0 12-8 20-20 28-12-8-20-16-20-28V16l20-8z" />
-          <path d="M24 32l6 6 10-12" strokeLinecap="round" strokeLinejoin="round" />
-        </svg>
-      ),
-      'audit-assurance': (
-        <svg className="w-12 h-12" viewBox="0 0 64 64" fill="none" stroke="currentColor" strokeWidth="2">
-          <circle cx="28" cy="28" r="12" />
-          <path d="M36 36l12 12" strokeLinecap="round" />
-          <path d="M24 28h8M28 24v8" strokeLinecap="round" />
-        </svg>
-      ),
-      'taxation': (
-        <svg className="w-12 h-12" viewBox="0 0 64 64" fill="none" stroke="currentColor" strokeWidth="2">
-          <rect x="16" y="12" width="32" height="40" rx="2" />
-          <path d="M24 20h16M24 28h16M24 36h10" strokeLinecap="round" />
-          <circle cx="44" cy="44" r="8" />
-          <path d="M41 41l6 6" strokeLinecap="round" />
+          <rect x="12" y="12" width="40" height="40" rx="4" />
+          <path d="M22 24h20M22 32h20M22 40h12" strokeLinecap="round" />
         </svg>
       ),
       'intellectual-property-rights': (
         <svg className="w-12 h-12" viewBox="0 0 64 64" fill="none" stroke="currentColor" strokeWidth="2">
-          <circle cx="32" cy="28" r="16" />
-          <path d="M28 24h8M32 24v8" strokeLinecap="round" />
-          <path d="M20 44h24" strokeLinecap="round" />
-          <path d="M32 40v8" strokeLinecap="round" />
+          <circle cx="32" cy="24" r="12" />
+          <path d="M32 36v16M24 44h16" strokeLinecap="round" />
         </svg>
       ),
-      'drafting-documentation': (
+      'tax': (
         <svg className="w-12 h-12" viewBox="0 0 64 64" fill="none" stroke="currentColor" strokeWidth="2">
-          <rect x="16" y="8" width="32" height="48" rx="2" />
-          <path d="M24 20h16M24 28h16M24 36h12" strokeLinecap="round" />
+          <rect x="16" y="16" width="32" height="32" rx="2" />
+          <path d="M24 24l16 16M40 24L24 40" strokeLinecap="round" />
         </svg>
       ),
-      'startup-msme': (
+      'strategic-business-advisory': (
         <svg className="w-12 h-12" viewBox="0 0 64 64" fill="none" stroke="currentColor" strokeWidth="2">
-          <path d="M32 12v8M32 44v8M12 32h8M44 32h8" strokeLinecap="round" />
-          <circle cx="32" cy="32" r="12" />
-          <path d="M28 32l3 3 5-6" strokeLinecap="round" strokeLinejoin="round" />
+          <path d="M12 48l12-24 12 16 16-28" strokeLinecap="round" strokeLinejoin="round" />
+          <circle cx="52" cy="12" r="4" fill="currentColor" />
+        </svg>
+      ),
+      'audit-assurance': (
+        <svg className="w-12 h-12" viewBox="0 0 64 64" fill="none" stroke="currentColor" strokeWidth="2">
+          <circle cx="28" cy="28" r="16" />
+          <path d="M40 40l12 12" strokeLinecap="round" strokeWidth="3" />
+          <path d="M22 28h12M28 22v12" strokeLinecap="round" />
         </svg>
       ),
     };
-    return icons[id] || icons['registration'];
+    return icons[id] || icons['corporate-legal'];
   };
 
   return (
     <section id="services" className="py-16 bg-white scroll-mt-20">
-      <div className="max-w-6xl mx-auto px-8">
+      <div className="max-w-7xl mx-auto px-8">
         <div className="text-center mb-16">
           <h2
             className="font-bold text-4xl mb-4"
@@ -83,7 +57,7 @@ export default function Services() {
           </h2>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
 
           {services.map((service) => (
             <Link
@@ -107,9 +81,21 @@ export default function Services() {
                   </div>
                 </div>
 
-                <p className="text-base text-white/90 leading-relaxed">
+                <p className="text-sm text-white/90 leading-relaxed mb-4">
                   {service.shortDescription}
                 </p>
+
+                <ul className="space-y-1">
+                  {service.features.slice(0, 3).map((feature, index) => (
+                    <li key={index} className="flex items-start text-xs text-white/80">
+                      <span className="mr-2 mt-1.5 w-1 h-1 rounded-full bg-white/60 flex-shrink-0"></span>
+                      <span>{feature}</span>
+                    </li>
+                  ))}
+                  {service.features.length > 3 && (
+                    <li className="text-xs text-white/60 itallic">...and more</li>
+                  )}
+                </ul>
               </div>
             </Link>
           ))}

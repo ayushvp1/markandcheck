@@ -1,12 +1,115 @@
-import Link from 'next/link';
-import { getContactInfo } from '../../data/contact';
-import ContactForm from '../../components/ContactForm';
+'use client';
 
-export default function ContactPage() {
+import { getContactInfo } from '../../data/contact';
+
+function SimpleContactForm() {
+  return (
+    <div className="bg-white rounded-xl shadow-lg p-8">
+      <h3
+        className="font-medium text-2xl mb-6"
+        style={{ color: 'var(--black)' }}
+      >
+        Get in Touch
+      </h3>
+
+      <form className="space-y-6">
+        {/* Full Name */}
+        <div>
+          <label htmlFor="name" className="block text-sm font-medium mb-2" style={{ color: 'var(--black)' }}>
+            Full Name *
+          </label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            required
+            className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-brown focus:border-transparent transition-colors"
+            placeholder="Enter your full name"
+          />
+        </div>
+
+        {/* Phone Number */}
+        <div>
+          <label htmlFor="phone" className="block text-sm font-medium mb-2" style={{ color: 'var(--black)' }}>
+            Phone Number *
+          </label>
+          <input
+            type="tel"
+            id="phone"
+            name="phone"
+            required
+            className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-brown focus:border-transparent transition-colors"
+            placeholder="(555) 123-4567"
+          />
+        </div>
+
+        {/* Address */}
+        <div>
+          <label htmlFor="address" className="block text-sm font-medium mb-2" style={{ color: 'var(--black)' }}>
+            Address *
+          </label>
+          <textarea
+            id="address"
+            name="address"
+            required
+            rows={3}
+            className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-brown focus:border-transparent transition-colors resize-vertical"
+            placeholder="Enter your full address"
+          />
+        </div>
+
+        {/* Email ID */}
+        <div>
+          <label htmlFor="email" className="block text-sm font-medium mb-2" style={{ color: 'var(--black)' }}>
+            Email ID *
+          </label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            required
+            className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-brown focus:border-transparent transition-colors"
+            placeholder="your@email.com"
+          />
+        </div>
+
+        {/* Message / Requirements */}
+        <div>
+          <label htmlFor="message" className="block text-sm font-medium mb-2" style={{ color: 'var(--black)' }}>
+            How can we help you? *
+          </label>
+          <textarea
+            id="message"
+            name="message"
+            required
+            rows={4}
+            className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-brown focus:border-transparent transition-colors resize-vertical"
+            placeholder="Share any details about your query or the services you're interested in"
+          />
+        </div>
+
+        {/* Submit Button */}
+        <div>
+          <button
+            type="submit"
+            className="w-full text-white py-4 rounded-lg font-medium transition-colors"
+            style={{ backgroundColor: '#8B7355' }}
+            onMouseEnter={(e) => (e.currentTarget.style.backgroundColor = '#6B5845')}
+            onMouseLeave={(e) => (e.currentTarget.style.backgroundColor = '#8B7355')}
+          >
+            Send Message
+          </button>
+        </div>
+      </form>
+    </div>
+  );
+}
+
+export default function SimpleContactPage() {
   const contact = getContactInfo();
 
   return (
-    <div className="min-h-screen bg-white">
+    <div className="min-h-screen bg-white pt-20">
       {/* Header */}
       <div className="py-16 bg-[#F5F1E8]">
         <div className="max-w-6xl mx-auto px-8 text-center">
@@ -20,19 +123,19 @@ export default function ContactPage() {
             className="font-normal text-xl max-w-3xl mx-auto"
             style={{ color: 'var(--medium-gray)' }}
           >
-            Ready to take control of your finances? Get in touch with our expert team for personalized accounting solutions
+            Share your details and we'll get back to you with the right solution for your business.
           </p>
         </div>
       </div>
 
       <div className="max-w-6xl mx-auto px-8 py-16">
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
-          {/* Contact Form */}
+          {/* Simple Contact Form */}
           <div className="lg:col-span-2">
-            <ContactForm />
+            <SimpleContactForm />
           </div>
 
-          {/* Contact Information Sidebar */}
+          {/* Contact Information Sidebar (same as contact page) */}
           <div className="lg:col-span-1">
             <div className="space-y-8">
               {/* Contact Info Card */}
@@ -43,7 +146,7 @@ export default function ContactPage() {
                 >
                   Get in Touch
                 </h3>
-                
+
                 <div className="space-y-4">
                   {/* Phone */}
                   <div className="flex items-center space-x-3">
@@ -54,7 +157,7 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <p className="text-sm font-medium" style={{ color: 'var(--black)' }}>Phone</p>
-                      <a 
+                      <a
                         href={`tel:${contact.phone}`}
                         className="transition-colors text-sm text-[#8B7355] hover:text-[#5C4A3A]"
                       >
@@ -72,7 +175,7 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <p className="text-sm font-medium" style={{ color: 'var(--black)' }}>Email</p>
-                      <a 
+                      <a
                         href={`mailto:${contact.email}`}
                         className="transition-colors text-sm text-[#8B7355] hover:text-[#5C4A3A]"
                       >
@@ -113,30 +216,6 @@ export default function ContactPage() {
                   <p>{contact.hours.weekdays}</p>
                   <p>{contact.hours.saturday}</p>
                   <p>{contact.hours.sunday}</p>
-                </div>
-              </div>
-
-              {/* Quick Actions */}
-              <div className="rounded-xl p-6 bg-[#E8DCC8]">
-                <h3
-                  className="font-medium text-xl mb-4"
-                  style={{ color: 'var(--black)' }}
-                >
-                  Quick Actions
-                </h3>
-                <div className="space-y-3">
-                  <a
-                    href={`tel:${contact.phone}`}
-                    className="block w-full text-white text-center py-3 rounded-lg font-medium transition-colors bg-[#8B7355] hover:bg-[#5C4A3A]"
-                  >
-                    Call Now
-                  </a>
-                  <a
-                    href={`mailto:${contact.email}`}
-                    className="block w-full text-center py-3 rounded-lg font-medium transition-colors border-2 border-[#8B7355] text-[#8B7355] hover:bg-[#8B7355] hover:text-white"
-                  >
-                    Send Email
-                  </a>
                 </div>
               </div>
             </div>
